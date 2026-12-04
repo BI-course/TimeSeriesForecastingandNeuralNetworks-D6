@@ -1,0 +1,16 @@
+{
+  "ticker": "JPM",
+  "downloaded_on": "2026-12-04",
+  "source": "Yahoo Finance (yfinance, auto_adjust=True)",
+  "start": "2014-01-01",
+  "predictors": {
+    "SP500": "^GSPC",
+    "TECH_FUND": "XLK",
+    "FIN_FUND": "XLF",
+    "VIX": "^VIX",
+    "US10Y": "^TNX",
+    "USD": "DX-Y.NYB",
+    "BRENT": "BZ=F",
+    "GOLD": "GC=F"
+  }
+}
